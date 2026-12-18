@@ -1,0 +1,20 @@
+<idea-plugin>
+    <id>dev.projecttitle.project-name-title</id>
+    <name>Project Name Title</name>
+    <vendor>Personal</vendor>
+
+    <description><![CDATA[
+        Shows only the project name in the IDE window title, so windows are easy to tell
+        apart in the taskbar, Dock, Cmd+Tab / Alt+Tab and Mission Control.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <!-- Override the IDE's built-in title builder with ours. -->
+        <applicationService
+                serviceInterface="com.intellij.openapi.wm.impl.FrameTitleBuilder"
+                serviceImplementation="dev.projecttitle.ProjectNameTitleBuilder"
+                overrides="true"/>
+    </extensions>
+</idea-plugin>
