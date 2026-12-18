@@ -21,5 +21,5 @@ pick the zip, then restart the IDE.
 
 ## Change the title
 
-Edit `getProjectTitle` in `src/main/kotlin/dev/projecttitle/ProjectNameTitleBuilder.kt`.
-For example, `= "${project.name} – IntelliJ"`
+In `src/main/kotlin/dev/projecttitle/ProjectNameTitle.kt`, change every `project.name`
+(there are two) to the title you want, for example `"${project.name} – IntelliJ"`.

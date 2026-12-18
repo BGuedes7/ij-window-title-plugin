@@ -11,10 +11,7 @@
     <depends>com.intellij.modules.platform</depends>
 
     <extensions defaultExtensionNs="com.intellij">
-        <!-- Override the IDE's built-in title builder with ours. -->
-        <applicationService
-                serviceInterface="com.intellij.openapi.wm.impl.FrameTitleBuilder"
-                serviceImplementation="dev.projecttitle.ProjectNameTitleBuilder"
-                overrides="true"/>
+        <!-- Runs when each project opens and locks its window title to the project name. -->
+        <postStartupActivity implementation="dev.projecttitle.ProjectNameTitleActivity"/>
     </extensions>
 </idea-plugin>
