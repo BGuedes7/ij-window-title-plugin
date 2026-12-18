@@ -4,7 +4,7 @@ An IntelliJ plugin that sets every project window's title to just the project na
 
 ## Build
 
-You need JDK 17 or newer. Gradle downloads JDK 21 and IntelliJ itself on the first run.
+You need JDK 17 or newer. Gradle downloads JDK 25 and IntelliJ itself on the first run.
 
     ./gradlew buildPlugin          # Windows: gradlew.bat buildPlugin
 

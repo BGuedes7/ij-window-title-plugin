@@ -1,9 +1,9 @@
 plugins {
-    kotlin("jvm") version "2.2.20"
+    kotlin("jvm") version "2.3.0"
     id("org.jetbrains.intellij.platform") version "2.20.1"
 }
 
-group = "dev.projecttitle"
+group = "com.bg.ij-plugin"
 version = "1.0.0"
 
 repositories {
@@ -16,18 +16,18 @@ repositories {
 dependencies {
     intellijPlatform {
         // The IDE the plugin is compiled against and launched in by `runIde`.
-        intellijIdea("2025.3")
+        intellijIdea("2026.1")
     }
 }
 
 kotlin {
-    jvmToolchain(21)
+    jvmToolchain(25)
 }
 
 intellijPlatform {
     pluginConfiguration {
         ideaVersion {
-            sinceBuild = "243"      // IntelliJ 2024.3 and newer
+            sinceBuild = "261"      // IntelliJ 2026.1 and newer (first release running on Java 25)
             untilBuild = provider { null } // no upper limit
         }
     }
